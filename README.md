@@ -13,3 +13,10 @@ El formulario POST /api/contacto, los enlaces de WhatsApp, teléfono, Cal.com, p
 
 ## Antes de publicar
 Confirma nombre y dominio, que el webhook de n8n está autorizado para esta nueva web y que el destino SMTP es el deseado. No se ha añadido Google Analytics porque no se proporcionó ID. La barra de cookies guarda la preferencia, pero no instala analítica. Verifica políticas de privacidad y condiciones comerciales.
+
+## Blog (/blog)
+- Los artículos NO viven en este repositorio: los genera y publica el agente SEO de Kelatos (Agentes V2 → organización «KelatosAi», clave kelatosai) y se leen en vivo de la API pública de Kelatos, sin token: https://db.affirmatechnology.com/kelatos-api/publico/blog?org=kelatosai
+- api/blog.js + lib/blog.js generan /blog y /blog/<slug> en el servidor, copiando cabecera, pie, WhatsApp, cookies y chat de index.html.
+- api/sitemap.js genera /sitemap.xml (se eliminó el sitemap.xml estático).
+- Estilos en assets/blog.css. Enlace «Blog» en el menú y en el pie.
+- assets/main.js: el envío del formulario solo se engancha si existe (#contact-form), para que el resto del script funcione en el blog.

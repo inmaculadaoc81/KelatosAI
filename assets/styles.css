@@ -28,3 +28,6 @@
 /* Ajuste borde botones flotantes */
 .float-wa{border-width:2px!important}
 #n8n-chat .chat-window-toggle,#n8n-chat [class*="chat-window-toggle"]{border-width:2px!important}
+/* Con «Blog» en el menú, los enlaces no caben en una línea por debajo de 1180px: menú hamburguesa hasta 1180px */
+@media(max-width:1180px){.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:82px;left:0;right:0;background:#0b1d2e;padding:20px 18px;flex-direction:column;align-items:stretch;gap:16px;font-size:14px}.nav-links.open{display:flex}.nav-links.open .nav-cta{margin-top:6px}}
+@media(max-width:760px){.nav-links{top:72px}}
